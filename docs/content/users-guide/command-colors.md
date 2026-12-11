@@ -1,11 +1,8 @@
 ---
-layout: default
-title: Color Commands (OKLCH, HSL, HSV, HWB)
-parent: User's Guide
-nav_order: 6
+title: "Color Commands (OKLCH, HSL, HSV, HWB)"
+description: "Inspect and adjust shape fill colors across OKLCH, HSL, HSV, and HWB while preserving alpha and theme colors."
+weight: 6
 ---
-
-# Color Commands
 
 Slides Power Toys lets you inspect and adjust shape fill colors across four color spaces—**OKLCH**, **HSL**, **HSV**, and **HWB**—while preserving each shape's existing transparency (alpha) and supporting grouped shapes and presentation theme colors.
 

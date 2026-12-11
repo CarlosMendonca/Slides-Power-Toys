@@ -1,11 +1,8 @@
 ---
-layout: default
-title: Getting Started
-parent: Developer's Guide
-nav_order: 1
+title: "Getting Started"
+description: "Prerequisites, local setup, clasp deployment, and project structure for Slides Power Toys."
+weight: 1
 ---
-
-# Getting Started
 
 ## Prerequisites
 

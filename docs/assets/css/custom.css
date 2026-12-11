@@ -1,0 +1,143 @@
+/* Slides Power Toys brand orange palette (#d04423 / #fbbc06),
+ * adapted for WCAG AA+ contrast in light and dark modes.
+ * Light mode primary-600 resolves to #c44121 (5.10:1 vs #fff).
+ * Dark mode primary-600 resolves to #ef653b (5.94:1 vs #111).
+ */
+:root {
+  --primary-hue: 12deg;
+  --primary-saturation: 71%;
+  --primary-lightness: 50%;
+}
+
+.dark {
+  --primary-hue: 15deg;
+  --primary-saturation: 85%;
+  --primary-lightness: 65%;
+}
+
+/* Accessible primary & secondary action buttons */
+.site-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.site-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.625rem 1.25rem;
+  border-radius: 0.5rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none !important;
+  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+}
+
+.site-btn-primary {
+  background-color: #d04423; /* Original SPT primary orange: 4.63:1 with white */
+  color: #ffffff !important;
+  border: 1px solid #d04423;
+}
+
+.site-btn-primary:hover {
+  background-color: #b53a1d;
+  border-color: #b53a1d;
+}
+
+.dark .site-btn-primary {
+  background-color: #ef653b; /* Bright orange for dark mode: 6.3:1 with dark text */
+  color: #1c0803 !important;
+  border-color: #ef653b;
+}
+
+.dark .site-btn-primary:hover {
+  background-color: #f4805c;
+  border-color: #f4805c;
+}
+
+.site-btn-secondary {
+  background-color: transparent;
+  color: #1f2937 !important;
+  border: 1px solid #d1d5db;
+}
+
+.site-btn-secondary:hover {
+  background-color: #fff7ed;
+  border-color: #d04423;
+  color: #b53a1d !important;
+}
+
+.dark .site-btn-secondary {
+  color: #e5e7eb !important;
+  border-color: #374151;
+}
+
+.dark .site-btn-secondary:hover {
+  background-color: rgba(239, 101, 59, 0.14);
+  border-color: #ef653b;
+  color: #f4805c !important;
+}
+
+/* Custom footer bar */
+.site-footer-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 2rem 0;
+  font-size: 0.875rem;
+}
+
+.site-footer-links a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.site-footer-links a:hover {
+  color: var(--color-primary-600);
+}
+
+.site-footer-meta {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* 404 page */
+.site-404 {
+  max-width: 36rem;
+  margin: 4rem auto;
+  text-align: center;
+}
+
+.site-404-code {
+  font-size: 4.5rem;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--color-primary-600);
+  margin-bottom: 1rem;
+}
+
+.site-404-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.site-404-text {
+  color: #4b5563;
+  margin-bottom: 2rem;
+}
+
+.dark .site-404-text {
+  color: #9ca3af;
+}
+
+.site-404 .site-actions {
+  justify-content: center;
+}

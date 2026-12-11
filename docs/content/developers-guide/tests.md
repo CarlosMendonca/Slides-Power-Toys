@@ -1,11 +1,8 @@
 ---
-layout: default
-title: Tests
-parent: Developer's Guide
-nav_order: 2
+title: "Tests"
+description: "Run fast local Node.js unit tests, type checks, and live Google Slides Apps Script integration tests."
+weight: 2
 ---
-
-# Testing
 
 Slides Power Toys has two complementary test layers: fast local unit tests and live Google Slides integration tests.
 

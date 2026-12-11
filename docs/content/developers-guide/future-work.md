@@ -1,11 +1,8 @@
 ---
-layout: default
-title: Future Work
-parent: Developer's Guide
-nav_order: 3
+title: "Future Work"
+description: "Planned and potential enhancements for Slides Power Toys."
+weight: 3
 ---
-
-# Future Work
 
 Planned and potential enhancements for Slides Power Toys:
 
@@ -13,4 +10,4 @@ Planned and potential enhancements for Slides Power Toys:
 - **Advanced Slides API Batching**: Optional `Slides.Presentations.batchUpdate` path for very large slides where single-request batching outperforms sequential `SlidesApp` calls.
 - **Multi-slide & Master/Layout Bulk Actions**: Additional utilities for standardizing formatting across an entire presentation.
 
-See [PLAN.md](https://github.com/carlosmendonca/Slides-Power-Toys/blob/master/PLAN.md) or the GitHub issue tracker for active roadmap items.
+See [PLAN.md](https://github.com/CarlosMendonca/Slides-Power-Toys/blob/master/PLAN.md) or the GitHub issue tracker for active roadmap items.

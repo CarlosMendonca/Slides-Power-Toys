@@ -1,0 +1,13 @@
+{
+  "name": "Slides Power Toys",
+  "short_name": "Slides Power Toys",
+  "description": "Google Slides extension with useful features that complement native commands.",
+  "start_url": "/Slides-Power-Toys/",
+  "display": "standalone",
+  "theme_color": "#d04423",
+  "background_color": "#ffffff",
+  "icons": [
+    { "src": "/Slides-Power-Toys/android-chrome-192x192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/Slides-Power-Toys/android-chrome-512x512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

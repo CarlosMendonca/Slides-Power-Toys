@@ -1,0 +1,12 @@
+<div class="site-footer-bar">
+  <div class="site-footer-links">
+    <span>© {{ now.Year }} <a href="https://carlosmendonca.github.io/" target="_blank" rel="noopener noreferrer">Carlos Mendonça</a>. Distributed under the <a href="https://github.com/CarlosMendonca/Slides-Power-Toys/blob/master/LICENSE" target="_blank" rel="noopener noreferrer">Apache 2.0 license</a>.</span>
+  </div>
+  {{- if not .switchesVisible -}}
+    {{- with (site.Params.theme.displayToggle | default true) -}}
+      <div class="site-footer-meta">
+        <span>{{ partial "theme-toggle.html" }}</span>
+      </div>
+    {{- end -}}
+  {{- end -}}
+</div>

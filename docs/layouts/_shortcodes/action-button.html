@@ -1,0 +1,5 @@
+{{- $href := .Get "href" -}}
+{{- $text := .Get "text" -}}
+{{- $variant := .Get "variant" | default "secondary" -}}
+{{- $external := hasPrefix $href "http" -}}
+<a href="{{ cond (not $external) ($href | relURL) $href }}" class="site-btn site-btn-{{ $variant }}"{{ if $external }} target="_blank" rel="noopener noreferrer"{{ end }}>{{ $text }}</a>

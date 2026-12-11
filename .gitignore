@@ -36,5 +36,10 @@ Temporary Items
 .apdisk
 
 # Devenv
-/src/.devenv                                                                                                     
+/src/.devenv
 /src/.devenv.flake.nix
+
+# Hugo (docs)
+docs/public/
+docs/resources/_gen/
+docs/.hugo_build.lock

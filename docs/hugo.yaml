@@ -1,0 +1,90 @@
+baseURL: "https://carlosmendonca.github.io/Slides-Power-Toys/"
+locale: "en-US"
+title: "Slides Power Toys"
+
+enableRobotsTXT: true
+enableGitInfo: false
+disableKinds:
+  - taxonomy
+  - term
+
+services:
+  googleAnalytics:
+    ID: "G-DB8HF844P2"
+
+module:
+  hugoVersion:
+    extended: true
+    min: "0.146.0"
+  imports:
+    - path: github.com/imfing/hextra
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+  highlight:
+    noClasses: false
+
+menu:
+  main:
+    - identifier: users-guide
+      name: "User's Guide"
+      pageRef: /users-guide
+      weight: 1
+    - identifier: developers-guide
+      name: "Developer's Guide"
+      pageRef: /developers-guide
+      weight: 2
+    - name: Search
+      weight: 3
+      params:
+        type: search
+    - name: GitHub
+      weight: 4
+      url: "https://github.com/CarlosMendonca/Slides-Power-Toys"
+      params:
+        icon: github
+
+params:
+  description: "Slides Power Toys is a Google Slides extension with useful features that complement native commands."
+  images:
+    - /android-chrome-512x512.png
+  social:
+    twitter: chemendonca
+
+  externalLinkDecoration: true
+
+  navbar:
+    displayTitle: true
+    displayLogo: true
+    logo:
+      path: android-chrome-192x192.png
+      dark: android-chrome-192x192.png
+      width: 24
+      height: 24
+    width: normal
+
+  theme:
+    default: system
+    displayToggle: true
+
+  page:
+    width: normal
+
+  footer:
+    enable: true
+    displayCopyright: false
+    displayPoweredBy: false
+    width: normal
+
+  editURL:
+    enable: true
+    base: "https://github.com/CarlosMendonca/Slides-Power-Toys/edit/master/docs/content"
+
+  search:
+    enable: true
+    type: flexsearch
+    flexsearch:
+      index: content
+      tokenize: forward
